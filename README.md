@@ -4,8 +4,9 @@ An evidence-first engineering harness for Google's
 [Physical-Engineering's Last Exam](https://github.com/google-research/ple). A model does the engineering. Separate,
 deterministic code decides whether the result may be called verified.
 
-**Status: no benchmark results yet.** The harness is built and unit-tested. It has not been run on the 29 public dev
-tasks, there is no baseline comparison, and `artifacts/` does not exist, so this is not yet a valid entry.
+**Status: no benchmark results yet.** The harness passes its own tests and the official kit's `submission.yaml`, `files`
+and `build` stages. It has not completed a live model call, so the kit's smoke and MCP stages, the 29 public dev tasks
+and the baseline comparison are all still to do. `artifacts/` does not exist, so this is not yet a valid entry.
 
 ## Problem
 
